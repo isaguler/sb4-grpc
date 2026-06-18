@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: sb4-grpc-client
+
+  grpc:
+    client:
+      channel:
+        warehouse:
+          target: "static://localhost:9090"
